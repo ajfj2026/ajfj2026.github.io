@@ -1,5 +1,5 @@
 import FSRS from "./fsrs.js";
-import KANJIS from "./kanjis.js";
+import KANJIS from "./kanjis.js?v=2";
 import QUESTIONS from "./questions.js";
 
 // ------------------------------------
